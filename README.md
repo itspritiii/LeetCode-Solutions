@@ -1,20 +1,58 @@
-# LeetCode-Solutions
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetCode Solutions | Preeti Kumari
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## About This Repository
+
+A collection of my LeetCode solutions documenting my journey in Data Structures, Algorithms, and problem-solving.
+
+As a Computer Science undergraduate at KIIT University, I am continuously strengthening my programming skills, logical thinking, and algorithmic knowledge through consistent coding practice.
+
+## LeetCode Statistics
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/itspritii?theme=dark&font=Roboto&ext=heatmap)
+
+## Solution Archive
+
+[View Previously Solved Problems](./historical-solutions)
+
+New accepted solutions are automatically synchronized with this repository using LeetHub v2.
+
+## Data Structures and Algorithms
+
+- Arrays and Strings
+- Linked Lists
+- Stacks and Queues
+- Binary Search
+- Sorting Algorithms
+- Hashing
+- Two Pointers
+- Sliding Window
+- Recursion and Backtracking
+- Dynamic Programming
+- Trees and Graphs
+
+## Objectives
+
+- Maintain consistent coding practice.
+- Improve algorithmic thinking.
+- Understand time and space complexity.
+- Develop efficient solutions.
+- Prepare for technical interviews.
+
+## Connect With Me
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/itspritii/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itspritiii)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itspritiii.github.io/)
+
+---
+
+*Consistency over perfection. One problem at a time.*
 
 <!---LeetCode Topics Start-->
-# LeetCode Topics
-## Backtracking
-|  |
-| ------- |
-| [0051-n-queens](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0051-n-queens) |
-| [0052-n-queens-ii](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
-## Algorithm X
-|  |
-| ------- |
-| [0051-n-queens](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0051-n-queens) |
-| [0052-n-queens-ii](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
-## Array
-|  |
-| ------- |
-| [0051-n-queens](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
