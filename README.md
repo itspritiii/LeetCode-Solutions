@@ -104,4 +104,8 @@ New accepted solutions are automatically synchronized with this repository using
 |  |
 | ------- |
 | [1796-second-largest-digit-in-a-string](https://github.com/itspritiii/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
