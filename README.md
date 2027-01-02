@@ -60,6 +60,7 @@ New accepted solutions are automatically synchronized with this repository using
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -68,4 +69,12 @@ New accepted solutions are automatically synchronized with this repository using
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
