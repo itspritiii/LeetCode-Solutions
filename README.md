@@ -92,4 +92,12 @@ New accepted solutions are automatically synchronized with this repository using
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/itspritiii/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/itspritiii/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
