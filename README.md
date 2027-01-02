@@ -61,6 +61,7 @@ New accepted solutions are automatically synchronized with this repository using
 | ------- |
 | [0053-maximum-subarray](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0055-jump-game) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -69,6 +70,7 @@ New accepted solutions are automatically synchronized with this repository using
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0055-jump-game) |
 ## Matrix
 |  |
 | ------- |
@@ -77,4 +79,8 @@ New accepted solutions are automatically synchronized with this repository using
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
