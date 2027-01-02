@@ -64,6 +64,7 @@ New accepted solutions are automatically synchronized with this repository using
 | [0055-jump-game](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -77,10 +78,12 @@ New accepted solutions are automatically synchronized with this repository using
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/itspritiii/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 ## Greedy
 |  |
 | ------- |
